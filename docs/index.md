@@ -1,17 +1,8 @@
-# Welcome to MkDocs
+# Welcome to KC Cyber Learning!
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+This documentation website is your comprehensive guide to navigating the exciting and ever-evolving world of cybersecurity and other essential IT certifications. Whether you're a complete beginner looking to break into the field, a seasoned professional aiming to expand your skillset, or simply curious about the digital landscape, you've come to the right place.
 
-## Commands
+Our goal is to provide clear, concise, and actionable information to help you achieve your learning objectives. We'll cover a wide range of topics, from foundational cybersecurity concepts to advanced techniques, and offer insights into various industry-recognized certifications that can boost your career.
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+Get ready to embark on a journey of discovery and empower yourself with the knowledge and skills needed to thrive in the digital age!
 
-## Project layout
-
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
